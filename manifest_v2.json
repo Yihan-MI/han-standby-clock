@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "979870811818",
+    "restype": "watchface",
+    "name": "HAN待机时钟标准版",
+    "description": "HAN 待机时钟 · 横屏大字表盘\n\n以纯黑为底，呈现横排大数字与玻璃叠字质感，四个字位各带一点微倾斜和错位，简洁耐看。\n\n配色：晴空蓝 / 极光绿 / 落日橙 / 樱花粉（长按表盘 → 样式切换）\n\n适配：\n· Redmi Watch 5（432×514）静态版：4 套配色 + 灰色 AOD\n\n抬腕一眼看清时间，极简、不花哨。",
+    "preview": [
+      "media/7744.png",
+      "media/7745.png",
+      "media/7746.png",
+      "media/7747.png"
+    ],
+    "icon": "media/7718.webp",
+    "cover": "media/7743.png",
+    "author": [
+      {
+        "name": "yihan15769323024",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/HAN待机时钟-RedmiWatch5.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
